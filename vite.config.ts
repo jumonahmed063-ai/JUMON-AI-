@@ -16,6 +16,7 @@ export default defineConfig(({mode}) => {
       },
     },
     server: {
+      allowedHosts: ['e2b.app', '.e2b.app', 'agent37.app', '.agent37.app', 'on.boat.dev', '.on.boat.dev', '.localhost'],
       // HMR is disabled in AI Studio via DISABLE_HMR env var.
       // Do not modifyâfile watching is disabled to prevent flickering during agent edits.
       hmr: process.env.DISABLE_HMR !== 'true',
